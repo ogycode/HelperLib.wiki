@@ -10,7 +10,7 @@ For more information on the methods and fields of classes is in this wiki below.
 
  - Settings
   - [RegSettings](RegSettings-Class)
-  - [ISettingStruct](ISettingStruct-Interface) WIP
+  - [ISettingStruct](ISettingStruct-Interface)
  - Update
   - [UpdateClient]() WIP
   - [DownloadClient]() WIP
