@@ -39,7 +39,7 @@ using(RegSettings rgs = new RegSettings("Your app name"))
     string s = rgs.GetValue<string>("text");
     double d = rgs.GetValue<int>("number 2");
     //get or create default
-    float f = rgs.GetValue<float>("number 3, 4.8f);
+    float f = rgs.GetValue<float>("number 3", 4.8f);
 }
 ```
 
