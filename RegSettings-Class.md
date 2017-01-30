@@ -1,4 +1,3 @@
-# RegSettings Class
 Class for working with app's settings, saving in register in real time
 
 ## Syntax
