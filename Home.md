@@ -9,7 +9,7 @@ For more information on the methods and fields of classes is in this wiki below.
 ### Content of library:
 
  - Settings
-  - [RegSettings](RegSettings) WIP
+  - [RegSettings](RegSettings-Class)
   - [ISettingStruct](d) WIP
  - Update
   - [UpdateClient]() WIP
