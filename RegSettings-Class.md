@@ -1,4 +1,4 @@
-Class for working with app's settings, saving in register in real time
+Class for working with app's settings
 
 ## Syntax
 ```csharp
