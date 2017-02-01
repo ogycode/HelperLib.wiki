@@ -12,8 +12,8 @@ For more information on the methods and fields of classes is in this wiki below.
   - [RegSettings](RegSettings-Class)
   - [ISettingStruct](ISettingStruct-Interface)
  - Update
-  - [UpdateClient]() WIP
-  - [DownloadClient]() WIP
-  - [UpdateItem]() WIP
-  - [Version]() WIP
+  - [UpdateClient](UpdateClient-Class) WIP
+  - [DownloadClient](DownloadClient-Class) WIP
+  - [UpdateItem](UpdateItem-Class) WIP
+  - [Version](Version-Class) WIP
 
