@@ -19,8 +19,8 @@ public class TestStruct : ISettingStruct
     public int a, b, c, g;
         
     public TestStruct(){}
-
     public TestStruct(string str) => SetValue(str); 
+ 
     public string GetValue() => return $"{a}|{b}|{c}|{g}"; 
     public void SetValue(string value)
     {
