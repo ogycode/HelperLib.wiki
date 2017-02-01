@@ -6,25 +6,25 @@ public class RegSettings
 ```
 
 ## Constructors
-| Name          | Description   | 
-| ------------- |:-------------:|
-| RegSettings(string)      | Initializes a new instance of the RegSettings class |
+|| Name          | Description   | 
+|------------------|----------- |:-------------:|
+|📦| RegSettings(string)      | Initializes a new instance of the RegSettings class |
 
 ## Properties
-| Name          | Description   | 
-| ------------- |:-------------:|
-| AppName                  | Gets or sets the application name |
+|                  | Name          | Description   | 
+|------------------| ------------- |:-------------:|
+|📛| AppName       | Gets or sets the application name |
 
 ## Methods
-| Name          | Description   | 
-| ------------- |:-------------:|
-| DeleteValue(string)      | Remove setting from settings and register |
-| GetValue<T>(string)      | Return setting by name |
-| GetValue<T>(string, T)   | Return setting by name or if not contains create defaul setting |
-| SetValue<T>(string, T)   | Edit conatains setting or add new |
-| Clear()                  | Clear all settings |
-| Dispose()                | Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources |
-| GetEnumerator()          | Returns an enumerator that iterates through a collection |
+|                | Name          | Description   | 
+|----------------| ------------- |:-------------:|
+|📦| DeleteValue(string)      | Remove setting from settings and register |
+|📦| GetValue<T>(string)      | Return setting by name |
+|📦| GetValue<T>(string, T)   | Return setting by name or if not contains create defaul setting |
+|📦| SetValue<T>(string, T)   | Edit conatains setting or add new |
+|📦| Clear()                  | Clear all settings |
+|📦| Dispose()                | Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources |
+|📦| GetEnumerator()          | Returns an enumerator that iterates through a collection |
 
 ## Examples
 ```csharp
