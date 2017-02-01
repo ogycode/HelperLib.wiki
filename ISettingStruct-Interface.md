@@ -6,10 +6,10 @@ public interface ISettingStruct
 ```
 
 ## Methods
-| Name          | Description   | 
-| ------------- |:-------------:|
-| GetValue()       | Return all fields as string |
-| SetValue(string) | Setting fields from input string |
+|               | Name          | Description   | 
+|---------------| ------------- |:-------------:|
+|📦| GetValue()       | Return all fields as string |
+|📦| SetValue(string) | Setting fields from input string |
 
 ## Examples
 How to create custom struct
