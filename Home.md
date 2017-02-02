@@ -13,7 +13,7 @@ For more information on the methods and fields of classes is in this wiki below.
   - [ISettingStruct](ISettingStruct-Interface)
  - Update
   - [UpdateClient](UpdateClient-Class) 
-  - [DownloadClient](DownloadClient-Class) WIP
+  - [DownloadClient](DownloadClient-Class) 
   - [UpdateItem](UpdateItem-Class) WIP
   - [Version](Version-Class) WIP
 
