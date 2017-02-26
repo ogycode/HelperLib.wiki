@@ -14,6 +14,6 @@ For more information on the methods and fields of classes is in this wiki below.
  - Update
   - [UpdateClient](UpdateClient-Class) 
   - [DownloadClient](DownloadClient-Class) 
-  - [UpdateItem](UpdateItem-Class) WIP
+  - [UpdateItem](UpdateItem-Class)
   - [Version](Version-Class) WIP
 
