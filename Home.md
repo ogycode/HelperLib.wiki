@@ -8,10 +8,11 @@ For more information on the methods and fields of classes is in this wiki below.
 
 ### Content of library:
 
- - Settings
+ Settings:
   - [RegSettings](RegSettings-Class)
   - [ISettingStruct](ISettingStruct-Interface)
- - Update
+
+ Update:
   - [UpdateClient](UpdateClient-Class) 
   - [DownloadClient](DownloadClient-Class) 
   - [UpdateItem](UpdateItem-Class)
