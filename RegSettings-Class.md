@@ -6,7 +6,7 @@ public class RegSettings
 ```
 
 ## Constructors
-| Name          | Description   | 
+| |  Name          | Description   | 
 |------------------|----------- |:-------------:|
 |📦| RegSettings(string)      | Initializes a new instance of the RegSettings class |
 
