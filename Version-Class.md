@@ -6,7 +6,7 @@ public class Version
 ```
 
 ## Constructors
-|| Name          | Description   | 
+|  | Name          | Description   | 
 |------------------|----------- |:-------------:|
 |📦| Version()                                 | Initializes a new instance of the Version class |
 |📦| Version(string,string,string,string)      | Initializes a new instance of the Version class |
