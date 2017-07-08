@@ -9,16 +9,16 @@ For more information on the methods and fields of classes is in this wiki below.
 ## Content of library:
 
  - **Settings:**
-  - [RegSettings](RegSettings-Class)
-  - [ISettingStruct](ISettingStruct-Interface)
+   - [RegSettings](RegSettings-Class)
+   - [ISettingStruct](ISettingStruct-Interface)
  - **Update:**
-  - [UpdateClient](UpdateClient-Class) 
-  - [DownloadClient](DownloadClient-Class) 
-  - [UpdateItem](UpdateItem-Class)
-  - [Version](Version-Class)
+   - [UpdateClient](UpdateClient-Class) 
+   - [DownloadClient](DownloadClient-Class) 
+   - [UpdateItem](UpdateItem-Class)
+   - [Version](Version-Class)
  - **INI:**
-  - [INIFile](INIFile-Class)
+   - [INIFile](INIFile-Class)
  - **Localization:**
-  - [Language](Language-Class)
-  - [Manager](Manager-Class)
+   - [Language](Language-Class)
+   - [Manager](Manager-Class)
 
