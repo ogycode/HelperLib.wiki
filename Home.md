@@ -6,15 +6,19 @@ HelperLib is a library which contains small helper classes that I use in my proj
 
 For more information on the methods and fields of classes is in this wiki below.
 
-### Content of library:
+## Content of library:
 
- Settings:
+ - **Settings:**
   - [RegSettings](RegSettings-Class)
   - [ISettingStruct](ISettingStruct-Interface)
-
- Update:
+ - **Update:**
   - [UpdateClient](UpdateClient-Class) 
   - [DownloadClient](DownloadClient-Class) 
   - [UpdateItem](UpdateItem-Class)
   - [Version](Version-Class)
+ - **INI:**
+  - [INIFile](INIFile-Class)
+ - **Localization:**
+  - [Language](Language-Class)
+  - [Manager](Manager-Class)
 
