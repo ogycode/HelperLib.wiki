@@ -34,7 +34,7 @@ public class UpdateClient
 using(UpdateClient update = new UpdateClient("https://example.com/update.json"))
 {
     update.NewVersion += UpdateNewVersion;
-    update.Check(new Version(1,0,0,0);
+    update.Check(new Version(1,0,0,0));
 }
 
 //Occurs when on server the version of app is higher
