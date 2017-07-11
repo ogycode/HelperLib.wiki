@@ -18,6 +18,8 @@ For more information on the methods and fields of classes is in this wiki below.
    - [Version](Version-Class)
  - **INI:**
    - [INIFile](INIFile-Class)
+   - [Content](Content-Class)
+   - [Section](Section-Class)
  - **Localization:**
    - [Language](Language-Class)
    - [Manager](Manager-Class)
