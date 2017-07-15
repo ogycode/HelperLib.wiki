@@ -1,1 +1,1 @@
-**Current version: 1.2.0.2**
+**Current version: 1.4.0.0**
