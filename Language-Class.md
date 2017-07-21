@@ -14,7 +14,7 @@ public class Language
 ## Properties
 |                  | Name          | Description   | 
 |------------------| ------------- |:-------------:|
-|📛| Code | Locale code (ex. en-us or uk-ua |
+|📛| Code | Locale code |
 |📛| Name | Name of language |
 
 # Version Information
