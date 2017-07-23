@@ -30,7 +30,7 @@ public class Manager
 |📦| AddLocale(string,string)          | Add new [Language](Language-Class) by name and code |
 |📦| RemoveKey(string)                 | Remove a key from all [Language](Language-Class)s in AvailableLanguages |
 |📦| RemoveLocale(string)              | Remove [Language](Language-Class) by name |
-|📦| RenameLocale(string,string)       | Rebane [Language](Language-Class) by name |
+|📦| RenameLocale(string,string)       | Renane [Language](Language-Class) by name |
 |📦| Save()                            | Save locales data to file|
 
 ## Events
