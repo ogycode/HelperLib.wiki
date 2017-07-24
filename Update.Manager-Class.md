@@ -1,4 +1,4 @@
-Class fo work with localization of application
+Class fo work with update of application
 
 ## Syntax
 ```csharp
