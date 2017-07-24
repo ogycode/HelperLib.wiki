@@ -1,4 +1,4 @@
-Download update files
+Class for download files (single and multiple)
 
 ## Syntax
 ```csharp
@@ -13,39 +13,20 @@ public class DownloadClient
 ## Methods
 |                | Name           | Description   | 
 |----------------| -------------  |:-------------:|
-|📦| Start()| Start download all files from list |
-|📦| DownloadFile(string, string)| Download single file |
-|📦| Dispose()|  Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources |
+|📦| Start()                         | Start download all files from list |
+|📦| DownloadFile(string, string)    | Download single file |
+|📦| Close()                         | Dispose and close object of [DownloadClient](DownloadClient-Class) |
 
 ## Events
 |               | Name          | Description   | 
 |---------------| ------------- |:-------------:|
 |⚡| DownloadProgress | Occurs when download progress was changed |
 |⚡| DownloadCompleted| Occurs when download all files is completed |
+|⚡| DownloadCompleted| Occurs when there are exceptions by WebClient |
 
 ## Examples
 ```csharp
-using(DownloadClient dc = new DownloadClient(Files, "C:\\temp")
-{
-     dc.DownloadProgress += DcDownloadProgress;
-     dc.DownloadCompleted += DcDownloadCompleted;
-     dc.Start();
-}
-    
-//Occurs when download progress was changed
-private void DcDownloadProgress(string name, int perc, double speed)
-{
-     textBlockSpeed.Text = $"{speed.ToString("0")} Kb/s";
-     progressBar.Value = perc;
-     textBlockFileName.Text = name;
-}
-
-//Occurs when download all files is completed
-private void DcDownloadCompleted()
-{
-     progressBar.IsIndeterminate = true;
-     textBlockSpeed.Text = "Completed";
-}
+//TODO
 ```
 
 # Version Information
