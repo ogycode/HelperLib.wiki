@@ -35,8 +35,8 @@ public class Manager
 ## Events
 |               | Name          | Description   | 
 |---------------| ------------- |:-------------:|
-|⚡| LoadError        | Occurs when current [Language](Language-Class) was change |
-|⚡| WebException     | Occurs when can not load a file of locales |
+|⚡| LoadError        | Occurs when file can not load |
+|⚡| WebException     | Occurs when any exception by WebClient |
 
 ## Examples
 ```csharp
