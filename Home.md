@@ -23,5 +23,5 @@ For more information on the methods and fields of classes is in this wiki below.
    - [Section](Section-Class)
  - **Localization:**
    - [Language](Language-Class)
-   - [Localization.Manager](Manager-Class)
+   - [Localization.Manager](Localization.Manager-Class)
 
