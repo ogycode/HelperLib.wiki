@@ -12,10 +12,11 @@ For more information on the methods and fields of classes is in this wiki below.
    - [RegSettings](RegSettings-Class)
    - [ISettingStruct](ISettingStruct-Interface)
  - **Update:**
-   - [UpdateClient](UpdateClient-Class) 
-   - [DownloadClient](DownloadClient-Class) 
-   - [UpdateItem](UpdateItem-Class)
+   - [Manager](Manager2-Class)
+   - [UpdateElement](UpdateElement-Class) 
    - [Version](Version-Class)
+   - [Worker](Worker-Class)
+   - [DownloadClient](DownloadClient-Class) 
  - **INI:**
    - [INIFile](INIFile-Class)
    - [Content](Content-Class)
