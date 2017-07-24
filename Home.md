@@ -12,7 +12,7 @@ For more information on the methods and fields of classes is in this wiki below.
    - [RegSettings](RegSettings-Class)
    - [ISettingStruct](ISettingStruct-Interface)
  - **Update:**
-   - [Manager](Manager2-Class)
+   - [Update.Manager](Manager2-Class)
    - [UpdateElement](UpdateElement-Class) 
    - [Version](Version-Class)
    - [Worker](Worker-Class)
@@ -23,5 +23,5 @@ For more information on the methods and fields of classes is in this wiki below.
    - [Section](Section-Class)
  - **Localization:**
    - [Language](Language-Class)
-   - [Manager](Manager-Class)
+   - [Localization.Manager](Manager-Class)
 
