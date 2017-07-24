@@ -1,4 +1,4 @@
-Class for store all content of *.ini file
+Class for zip and unzip files
 
 ## Syntax
 ```csharp
