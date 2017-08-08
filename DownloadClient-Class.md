@@ -23,7 +23,7 @@ public class DownloadClient
 |---------------| ------------- |:-------------:|
 |⚡| DownloadProgress | Occurs when download progress was changed |
 |⚡| DownloadCompleted| Occurs when download all files is completed |
-|⚡| DownloadCompleted| Occurs when there are exceptions by WebClient |
+|⚡| WebException|      Occurs when there are exceptions by WebClient |
 
 ## Examples
 ```csharp
