@@ -8,6 +8,7 @@ public class DownloadClient
 ## Constructors
 |               | Name          | Description   | 
 |---------------| ------------- |:-------------:|
+|📦| DownloadClient()                         | Initializes a new instance of the DownloadClient class |
 |📦| DownloadClient(List<string>,string)      | Initializes a new instance of the DownloadClient class |
 
 ## Methods
