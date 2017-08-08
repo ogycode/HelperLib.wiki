@@ -36,6 +36,7 @@ public class Manager
 |               | Name          | Description   | 
 |---------------| ------------- |:-------------:|
 |⚡| LoadError        | Occurs when file can not load |
+|⚡| DataLoaded       | Occurs when data of update was loaded |
 |⚡| WebException     | Occurs when any exception by WebClient |
 
 ## Examples
